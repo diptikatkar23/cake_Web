@@ -1,0 +1,9 @@
+ <!--<a href="#" class="logo"><i class="fa-solid fa-basket-shopping"></i>cake</a>
+
+
+    windows.onscroll = () => {
+    navbar.classList.remove('active');
+}
+--!
+
+

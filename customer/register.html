@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</head>
+
+<body1>
+    <header class="header">
+        <a href="#" class="logo"><i class="fa-solid fa-cake-candles"></i>Samidha's cakes</a>
+        <nav class="navbar">
+            <a href="index2.php">home</a>
+           
+        </nav>
+
+        <div class ="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+        
+           
+        </div>
+     </header>
+
+    <section class="wrapper">
+        <div class="form signup">
+            <header>Register</header>
+            <form  method="POST"  action="register.php"  class="w-50 bg-warning p-3" onsubmit="return validate()">
+                <input type="text"name="username" placeholder="Full Name" required/>
+                <input  minlength="2" maxlength="8"name="pass1" type="password"id="pass1" placeholder="password" required/>
+                <input type="password"  name="pass2"id="pass2" placeholder=" Retype password" required/>
+                <input type="text" name="userType" id="userType" placeholder="User Type" required/>
+                
+                <input type="submit" value="sign up"/>
+
+            </form>
+            
+        </div>
+
+        <script>
+            function validate(){
+                 pass1obj=document.getElementById("pass1");
+                 pass2obj=document.getElementById("pass2");
+
+               if (pass1obj.value===pass2obj.value){
+                 return true
+               }
+               else{
+                alert("password mismatch");
+                return false;
+               }
+            }
+
+        </script>
+
+        <div class="form login">
+            <header>login</header>
+            <form  method="POST"action="login.php" class="w-50 bg-success p-3">
+                <input type="text" name="username"placeholder="Full Name" required/>
+                <input type="password" name="pass1" placeholder="password" required/>
+                
+               <input type="submit" value="login"/>
+            </form>
+            
+        </div>
+        <script>
+            const wrapper=document.querySelector(".wrapper"),
+            signupHeader=document.querySelector(".signup header"),
+            loginHeader=document.querySelector(".login header");
+
+            loginHeader.addEventListener("click",()=>{
+                wrapper.classList.add("active");
+            });
+
+            signupHeader.addEventListener("click",()=>{
+                wrapper.classList.remove("active");
+            });
+        </script>
+    </section>
+
+    
+</body1>
+</html>
+

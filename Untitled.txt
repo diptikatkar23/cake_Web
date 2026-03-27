@@ -1,0 +1,11 @@
+                                  
+      Remainggg..
+1.png cake img
+2.details 
+3.logout customer
+
+our category(sliding)
+
+
+
+onclick='openPopup()'

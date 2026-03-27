@@ -1,0 +1,251 @@
+😄 
+😢
+😠
+😎
+😍
+❤️
+:bestluck;
+
+
+
+<!--
+<section class="gallery">
+<h1 class="title">Read What<span>Our Customers Love About Us!!</span></h1>
+<div class="container1">
+  <div class="post">
+    <div class="text">Thanks for rating us!</div>
+    <div class="edit">Edit</div>
+  </div>
+  
+  <div class="star-widget">
+    <input type="radio" name="rate" id="rate-5">
+    <label for="rate-5" class="fas fa-star"></label>
+    <input type="radio" name="rate" id="rate-4">
+    <label for="rate-4" class="fas fa-star"></label>
+    <input type="radio" name="rate" id="rate-3">
+    <label for="rate-3"class="fas fa-star"></label>
+    <input type="radio" name="rate" id="rate-2">
+    <label for="rate-2"class="fas fa-star"></label>
+    <input type="radio" name="rate" id="rate-1">
+    <label for="rate-1"class="fas fa-star"></label>
+    <form action="#">
+      <header></header>
+      <div class="textarea">
+        <textarea cols="30" placeholder="Describe Your Experience...."></textarea>
+      </div>
+      <div class="btn4">
+                <button type="submit">Post</button>
+      </div>
+    </form>
+  </div>
+  </div>
+ 
+  </section>
+  <script>
+    const btn4 = document.querySelector("button");
+    const post = document.querySelector(".post");
+    const widget= document.querySelector(".star-widget");
+    const editBtn = document.querySelector(".edit");
+   btn4.onclick=()=>{
+  widget.style.display="none";
+  post.style.display="block";
+
+
+
+  editBtn.onclick=()=>{
+  widget.style.display="block";
+  post.style.display="none";
+  }
+  return false;
+
+}
+
+
+CSS
+
+.container1{
+    position: relative;
+    width: 400px;
+    background: #e75480;        /*#F26B8A*/
+    padding: 20px 30px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.container1 .post{
+    display: none;
+}
+.container1 .text{
+    font-size: 25px;
+    color: #666;
+    font-weight: 500;
+}
+.container1 .edit{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 16px;
+    color: #666;
+    font-weight: 500;
+    cursor: pointer;
+}
+.container1 .edit:hover{
+    text-decoration: underline;
+}
+.container1 .star-widget input{
+    display: none;
+}
+.star-widget label{
+    font-size: 40px;
+    color: #eee;
+    padding: 10px;
+    float: right;
+    transition: all 0.2s ease;
+}
+input:not(:checked) ~ label:hover,
+input:not(:checked) ~ label:hover ~ label{
+    color: #fd4;
+}
+input:checked ~ label{
+    color: #fd4;
+}   
+input #rate-5:checked ~ label{
+    color: #fe7;
+    text-shadow:  0 0 20px #952;
+}
+ #rate-1:checked ~ form header:before{
+content: "I Just Hate It!😠";
+}
+
+#rate-2:checked ~ form header:before{
+    content: "I Don't Like It!😢" ; 
+    }
+
+    #rate-3:checked ~ form header:before{
+        content: "It Is Awesome!😄 ";
+        }
+
+        #rate-4:checked ~ form header:before{
+            content: "I Just Like It!😎";
+            }
+
+            #rate-5:checked ~ form header:before{
+                content: "I Just Love It!😍";
+                }
+                
+.container1 from{
+    display: none;
+}
+input:checked ~ from{
+    display: block;
+}
+
+form header{
+    width: 100%;
+    font-size:25px;
+    color:#222;
+    font-weight: 500;
+    margin: 5px 0 20px 0;
+    text-align: center;
+    transition: all 0.2s ease;
+
+}
+
+
+
+form .textarea{
+    height:100px;
+    width:100%;
+    overflow:hidden;
+}
+
+form .textarea textarea{
+    height:100%;
+    width:100%; 
+    outline:none;
+    color:#A50B5E;
+    border:1px solid #333;
+    background: #F6ADC6;
+    padding: 10px;
+    font-size:17px;
+    resize: none;
+}
+
+form .btn4{
+    height:45px;
+    width:100%;
+    margin:15px 0;
+
+}
+
+form .btn4 button{
+    height:100%;
+    width:100%;
+    border:1px solid #444;
+    outline:none;
+    background:var(--Chinapink);
+    color:#222;
+      font-size:17px;
+      font-weight: 500;
+      text-transform: uppercase;
+      cursor:pointer;
+      transition: all 0.3sec ease;
+    }
+
+    form .btn4 button:hover{
+         background:#A50B5E;
+    }
+
+    .container__right {
+        display:grid;
+        gap:2rem;
+    }
+
+    .card{
+        padding: 2rem;
+        padding-left: 50rem;
+        display: flex;
+        align-items:flex-start;
+        gap: 2rem;
+        background-color: var(--white);
+        border-radius:1rem;
+        box-shadow:5px 5px 20px rgba(0,0,0,0.2);
+        cursor:pointer;
+    }
+
+    .card img{
+        max-width:75px;
+        border-radius:100%;
+
+    }
+
+
+    .card__content{
+        display:flex;
+        gap:1rem;
+    }
+
+    .card__content span i{
+        font-size: 2rem;
+        color:var(--primary-color);
+    }
+
+    .card__details p{
+        font-style:italic;
+        color: var(--Chinapink);
+        margin-bottom:1rem;
+
+    }
+
+    .card__details h4{
+        text-align:right;
+        color:var(--primary-color);
+        font-size:1rem;
+        font-weight:500;
+    }
+
+
+  </script>-->
